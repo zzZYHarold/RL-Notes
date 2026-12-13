@@ -1,0 +1,10 @@
+{
+  "training_seconds": 107.58476859983057,
+  "sha256": {
+    "double_dqn_cartpole.pth": "f84db0b43a60bd7f67b0d108e6230334f36579b397d55a5644507fbbf901d3a4",
+    "double_dqn_training_curve.png": "ed7b246ce3b05e58f83af5b78848c7c3da3b411ae84d4d39138c933a11f953a2",
+    "training.csv": "e3eb6eea0ec19406e36c41e138c556fcff86d0236746c12da18e547396682ba1",
+    "evaluation.csv": "1957fd67a670478cbd841ef7df2d37042c33ccc2d91bf5174bcf48f1ddc94d35",
+    "config.json": "052f7aa1880e7b9ae40f28a7d4dbb02256d7fd3b3f3efd6472f36864673203c0"
+  }
+}

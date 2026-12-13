@@ -1,0 +1,54 @@
+{
+  "seeds": [
+    42,
+    2042,
+    4042
+  ],
+  "algorithms": [
+    "dqn",
+    "double",
+    "dueling",
+    "per"
+  ],
+  "env": "CartPole-v1",
+  "device": "cpu",
+  "torch_threads": 1,
+  "episodes": 1000,
+  "stop_avg100": 475,
+  "reset_seed": "seed + episode (1-based)",
+  "hidden": [
+    128,
+    128
+  ],
+  "optimizer": "Adam",
+  "loss": "SmoothL1",
+  "lr": 0.001,
+  "gamma": 0.99,
+  "capacity": 100000,
+  "batch": 64,
+  "learning_starts": 1000,
+  "target_steps": 1000,
+  "epsilon": [
+    1.0,
+    0.05,
+    20000
+  ],
+  "per": {
+    "alpha": 0.6,
+    "priority_eps": 1e-06,
+    "beta_start": 0.4,
+    "beta_end": 1.0,
+    "beta_anneal_steps": 100000
+  },
+  "eval_seed": 10000,
+  "eval_episodes": 20,
+  "checkpoint": "final",
+  "python": "3.14.2",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.4",
+  "gymnasium": "1.4.0",
+  "matplotlib": "3.11.2",
+  "algo": "per",
+  "seed": 4042,
+  "network": "standard"
+}

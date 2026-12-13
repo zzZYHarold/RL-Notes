@@ -1,0 +1,10 @@
+{
+  "training_seconds": 89.4175598998554,
+  "sha256": {
+    "dueling_dqn_cartpole.pth": "b8204d29dd3534c855895e530b9c0b606c2e06f8e423f941ec28e913be457445",
+    "dueling_dqn_training_curve.png": "a31858cc835fc8732efb18209ae1d16be6bf12f9ffd9c01ebfd7f29945422572",
+    "training.csv": "aa84606cc04b25b15208835d86fbab3d10778452e6317644387171da80564aed",
+    "evaluation.csv": "21736ad0c2604a9b750c8390b513e5474f118149ad6a2b4b1dc8b6b7a030c2ec",
+    "config.json": "e403c2a35365d0c4f5ff367ad0f796a0d122c6009970a38736741c5b827c7212"
+  }
+}
